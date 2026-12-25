@@ -1,0 +1,13 @@
+{
+  "name": "Звонок — расписание",
+  "short_name": "Звонок",
+  "start_url": "./",
+  "scope": "./",
+  "display": "standalone",
+  "orientation": "portrait",
+  "background_color": "#14082e",
+  "theme_color": "#14082e",
+  "icons": [
+    { "src": "icon.svg", "sizes": "192x192 512x512 any", "type": "image/svg+xml" }
+  ]
+}
